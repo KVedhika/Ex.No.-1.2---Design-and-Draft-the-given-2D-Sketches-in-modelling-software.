@@ -36,6 +36,9 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
+
+ <img width="1491" height="1055" alt="Engineering Flange Drawing with Updated Title Block" src="https://github.com/user-attachments/assets/a4da80ae-b1d0-49b3-9273-958ba43b0268" />
+
  
  
  ## RESULT
